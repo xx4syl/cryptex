@@ -441,5 +441,5 @@ func getNewPasswordWithRetry() (string, error) {
 	inputPassword = ""
 
 	fmt.Print("new ")
-	return getNewPasswordWithRetry()
+	return getPasswordWithRetry()
 }
